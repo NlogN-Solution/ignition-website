@@ -6,7 +6,7 @@ import { AboutJourney } from "@/components/about/AboutJourney";
 import { AboutStory, AboutApproach, AboutStudents, AboutPurpose, AboutCta } from "@/components/about/AboutSections";
 import { pageMetadata } from "@/lib/seo";
 
-const title = "About Ignition | Making UK University Applications Clearer";
+const title = "About Ignition | Making the  UK University Applications Clearer";
 const baseMetadata = pageMetadata({
   title,
   description: "Learn how Ignition helps students explore UK universities, understand study options, prepare applications and stay informed throughout their journey.",
